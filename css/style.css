@@ -1,0 +1,578 @@
+:root {
+  --dark-color: #101d2b;
+  --dark-card: #1b2b3c;
+  --accent-color: #e2ad55;
+  --page-color: #f3f1ec;
+  --white-color: #ffffff;
+  --text-color: #263747;
+  --muted-color: #667684;
+  --border-color: #d8d5ce;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page-color);
+  color: var(--text-color);
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: var(--accent-color);
+}
+
+.site-header {
+  padding: 1.2rem 0;
+  background: var(--dark-color);
+  color: var(--white-color);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand {
+  color: var(--accent-color);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+}
+
+.brand span {
+  display: block;
+  color: var(--white-color);
+  font-size: 0.65rem;
+  font-weight: 400;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.nav-links a {
+  color: var(--white-color);
+  font-size: 0.9rem;
+}
+
+.hero {
+  padding: 5rem 0;
+  background: var(--dark-color);
+  color: var(--white-color);
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 3rem;
+}
+
+.eyebrow,
+.section-kicker,
+.card-label,
+.note-label {
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+}
+
+.hero h1 {
+  margin: 0.8rem 0;
+  font-size: 3rem;
+  line-height: 1.3;
+}
+
+.hero-description {
+  max-width: 520px;
+  color: #e4e9ed;
+  font-size: 1.15rem;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.button,
+.submit-button,
+button {
+  display: inline-block;
+  padding: 0.8rem 1.3rem;
+  border: 1px solid var(--accent-color);
+  background: var(--accent-color);
+  color: var(--dark-color);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.button:hover,
+.submit-button:hover,
+button:hover {
+  background: #f0c77e;
+  color: var(--dark-color);
+}
+
+.text-link {
+  color: var(--white-color);
+  font-weight: 700;
+}
+
+.hero-card {
+  padding: 2rem;
+  border: 1px solid #526171;
+  background: var(--dark-card);
+}
+
+.hero-card-title {
+  margin: 0.5rem 0;
+  color: var(--white-color);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero-card p {
+  color: #d8e0e7;
+}
+
+.hero-card hr {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid #526171;
+}
+
+.hero-card-footer {
+  display: flex;
+  justify-content: space-between;
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+.intro-layout,
+.beginning-layout,
+.approach-layout,
+.feedback-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.intro-content h2,
+.section-heading h2,
+.approach-layout h2,
+.feedback-content h2 {
+  margin: 0.4rem 0 1rem;
+  color: var(--dark-color);
+  font-size: 2rem;
+}
+
+.intro-content p,
+.section-heading .section-description,
+.approach-description,
+.feedback-description {
+  color: var(--muted-color);
+}
+
+.intro-fact {
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  background: var(--white-color);
+}
+
+.fact-number {
+  margin: 0;
+  color: var(--accent-color);
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.fact-label {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+}
+
+.intro-fact h3 {
+  margin-bottom: 0;
+  color: var(--dark-color);
+  font-size: 1.4rem;
+}
+
+.guide-section,
+.journey-section {
+  background: var(--white-color);
+}
+
+.section-heading {
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.guide-card {
+  padding: 1.7rem;
+  border: 1px solid var(--border-color);
+  background: var(--page-color);
+}
+
+.card-number {
+  margin: 0;
+  color: var(--accent-color);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.guide-card h3,
+.beginning-card h3 {
+  color: var(--dark-color);
+  font-size: 1.3rem;
+}
+
+.guide-card p {
+  color: var(--muted-color);
+}
+
+.guide-card a {
+  color: var(--dark-color);
+  font-weight: 700;
+}
+
+.beginning-section {
+  background: #e9e5dc;
+}
+
+.beginning-card {
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  background: var(--white-color);
+}
+
+.beginning-description {
+  color: var(--muted-color);
+}
+
+.beginning-card button {
+  margin-top: 1rem;
+}
+
+.details-text {
+  padding: 1rem;
+  border-right: 3px solid var(--accent-color);
+  background: var(--page-color);
+}
+
+.beginning-note {
+  padding: 2rem;
+  background: var(--dark-color);
+  color: var(--white-color);
+}
+
+.beginning-note h3 {
+  color: var(--white-color);
+  font-size: 1.5rem;
+}
+
+.beginning-note p:last-child {
+  color: #d8e0e7;
+}
+
+.journey-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 0;
+}
+
+.journey-list li {
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  background: var(--page-color);
+}
+
+.journey-period {
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.journey-list h3 {
+  color: var(--dark-color);
+}
+
+.journey-description {
+  color: var(--muted-color);
+}
+
+.journey-note {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+}
+
+.approach-section {
+  background: var(--dark-color);
+  color: var(--white-color);
+}
+
+.approach-layout h2 {
+  color: var(--white-color);
+}
+
+.approach-layout > div > p:last-child {
+  color: #d8e0e7;
+}
+
+.approach-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.approach-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #526171;
+  background: var(--dark-card);
+}
+
+.approach-item span {
+  color: var(--accent-color);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.approach-item p {
+  margin: 0;
+}
+
+.feedback-section {
+  background: var(--page-color);
+}
+
+.feedback-note {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-right: 3px solid var(--accent-color);
+  background: var(--white-color);
+}
+
+.feedback-note p {
+  margin-bottom: 0;
+}
+
+form {
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  background: var(--white-color);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  color: var(--dark-color);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--border-color);
+  background: var(--white-color);
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.error {
+  margin: 0;
+  color: #b00020;
+  font-size: 0.85rem;
+}
+
+.is-invalid {
+  border: 2px solid #b00020;
+}
+
+.is-hidden {
+  display: none;
+}
+
+.form-status {
+  color: var(--dark-color);
+  font-weight: 700;
+}
+
+.site-footer {
+  padding: 1.5rem 0;
+  background: var(--dark-color);
+  color: var(--white-color);
+}
+
+.footer-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-brand {
+  color: var(--accent-color);
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+}
+
+@media (min-width: 768px) {
+  .hero-layout,
+  .intro-layout,
+  .beginning-layout,
+  .approach-layout,
+  .feedback-layout,
+  .api-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .journey-list,
+  .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* مساحة الصورة الشخصية في الـ aside الأولى */
+.hero-photo-card {
+  padding: 1rem;
+  border: 1px solid #526171;
+  background: var(--dark-card);
+}
+
+.hero-photo-card figure {
+  margin: 0;
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+
+.hero-photo-card figcaption {
+  padding-top: 0.8rem;
+  color: var(--white-color);
+  text-align: center;
+}
+
+/* API practice section */
+.api-section {
+  background: #e9e5dc;
+}
+
+.api-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.api-content h2 {
+  margin: 0.4rem 0 1rem;
+  color: var(--dark-color);
+  font-size: 2rem;
+}
+
+.api-description,
+.api-note {
+  color: var(--muted-color);
+}
+
+.api-note {
+  padding-right: 1rem;
+  border-right: 3px solid var(--accent-color);
+}
+
+.api-card {
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  background: var(--white-color);
+}
+
+.api-card-label {
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+}
+
+.api-card blockquote {
+  margin: 1.5rem 0;
+  color: var(--dark-color);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.api-author {
+  color: var(--muted-color);
+  font-weight: 700;
+}
+
+.api-status {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+}
+
+.api-button {
+  margin-top: 0.5rem;
+}
